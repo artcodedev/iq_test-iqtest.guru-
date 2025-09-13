@@ -1,0 +1,40 @@
+.BurgerButtonUI {
+
+
+    &_wrap {
+        &_cont {
+            width: 15px;
+            height: 12px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            cursor: pointer;
+
+            &_line {
+                width: 100%;
+                border: 1px solid #000;
+                transition: all 300ms ease;
+            }
+
+            &_hidden {
+                transition: all 300ms ease;
+                opacity: 0;
+            }
+
+            &_line_top {
+                position: absolute;
+                transform: rotate(40deg);
+                transition: all 300ms ease;
+                top: 6px;
+            }
+
+            &_line_bottom {
+                position: absolute;
+                transition: all 300ms ease;
+                transform: rotate(-40deg);
+                top: 6px;
+            }
+        }
+    }
+}

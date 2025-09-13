@@ -1,0 +1,157 @@
+.BoostYourAbilities {
+    z-index: 2;
+    position: relative;
+
+    &_wrap {
+        max-width: 1280px;
+        margin: auto;
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+
+        &>h3 {
+            color: #2c3345;
+            font-size: 38px;
+            font-weight: 600;
+            text-align: center;
+            padding: 0;
+            margin: 0;
+        }
+
+        &>p {
+            margin: .5rem 0 1.7rem 0;
+            text-align: center;
+            color: #6e7583;
+            font-size: 1.2rem;
+            font-weight: 400;
+            padding: 0px;
+        }
+
+        &_cont {
+            display: flex;
+            gap: 1rem;
+
+            &_item {
+                border-radius: 14px;
+                padding-top: 1.5rem;
+                padding-bottom: 1.5rem;
+                padding: 1rem;
+                border: 1px solid #e5e7eb;
+                flex: 1 1 auto;
+                display: flex;
+                flex-direction: column;
+                width: 33%;
+
+                &_svg {
+                    width: 45px;
+                    height: 45px;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    background: #eff6ff;
+
+                    &>svg {
+                        color: #007aff;
+                    }
+                }
+
+                &>p {
+                    font-weight: 600;
+                    font-size: 1.125rem;
+                    margin: 0;
+                    color: #2c3345;
+                    padding: 15px 0px;
+                }
+
+                &_li {
+                    display: flex;
+                    align-items: start;
+                    padding-bottom: 10px;
+
+                    &_title {
+                        font-size: .875rem;
+                        color: #0d0d0e;
+                        margin-left: 10px;
+                    }
+
+                    &_svg {
+                        width: 16px;
+                        min-width: 16px;
+                        color: #007aff;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1290px) {
+
+    .BoostYourAbilities {
+        &_wrap {
+            padding-left: 1.5rem;
+            padding-right: 1.5rem;
+        }
+    }
+}
+
+
+@media screen and (max-width: 1020px) {
+
+    .BoostYourAbilities {
+
+        &_wrap {
+            padding-left: 1.5rem;
+            padding-right: 1.5rem;
+
+            &_cont {
+                flex-direction: column;
+
+                &_item {
+                    width: 100%;
+                    box-sizing: border-box;
+                }
+            }
+        }
+    }
+
+}
+
+@media screen and (max-width: 700px) {
+    .BoostYourAbilities {
+        &_wrap {
+
+            &>h3 {
+                font-size: 28px;
+            }
+
+            & > p {
+                font-size: 1rem;
+                margin: 0rem 0 1.7rem 0
+            }
+
+            &_cont {
+                &_item {
+                    &_li {
+                        &_title {
+                            line-height: 1.5;
+                        }
+                    } 
+                }
+            }
+
+        }
+    }
+}
+
+@media screen and (max-width: 760px) {
+    .BoostYourAbilities {
+        &_wrap {
+
+            &>h3 {
+                font-size: 28px;
+            }
+
+        }
+    }
+}

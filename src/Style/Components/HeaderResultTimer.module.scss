@@ -1,0 +1,53 @@
+.HeaderResultTimer {
+    height: 65px;
+    position: sticky;
+    top: 40px;
+    z-index: 100;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    &_wrap {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+
+        &_title {
+            font-size: .875rem;
+
+            &>span {
+                font-weight: 700;
+            }
+
+
+            &>span:nth-child(1) {
+                color: #0070F0;
+            }
+
+            &>span:nth-child(2) {
+                font-weight: 600;
+            }
+        }
+
+        &_timer {
+
+            font-weight: 700;
+            font-size: 1.125rem;
+
+        }
+    }
+}
+
+@media screen and (max-width: 750px) {
+    .HeaderResultTimer {
+        &_wrap {
+            margin-left: 1.5rem;
+            margin-right: 1.5rem;
+
+        }
+    }
+}

@@ -1,0 +1,58 @@
+.QuestionsUI {
+
+
+    &_wrap {
+
+        &_hidden {
+            width: 100%;
+            padding: 0;
+            margin: auto;
+            height: 0;
+            overflow: hidden;
+            opacity: 1;
+            color: rgba(75, 85, 99, 1);
+            font-size: 1rem;
+            transition: all 700ms ease;
+        }
+
+        &_active {
+            padding: 10px 0px;
+            height: auto;
+            overflow: none;
+            opacity: 1;
+            transition: all 500ms ease;
+        }
+
+        &_title {
+            padding: 25px 0px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+
+            &_txt {
+                color: rgba(31, 41, 55, 1);
+                font-weight: 500;
+            }
+
+            &_but {
+                color: rgba(156, 153, 175, 1);
+                cursor: pointer;
+                width: 16px;
+                height: 16px;
+                transition: all 300ms ease;
+
+                &>svg {
+                    width: 100%;
+                    height: 100%;
+                }
+
+                &_rotate {
+                    transform: rotate(140deg);
+                    transition: all 300ms ease;
+                }
+            }
+        }
+
+    }
+}

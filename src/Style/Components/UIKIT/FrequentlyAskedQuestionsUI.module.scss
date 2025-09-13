@@ -1,0 +1,88 @@
+.FrequentlyAskedQuestionsUI {
+
+    width: 100%;
+    transition: all 300ms ease;
+    cursor: pointer;
+    border-bottom: 1px solid #e5ebfa;
+
+    &>h2 {
+        display: flex;
+        justify-content: space-between;
+        margin: 0;
+        padding-top: 18px;
+        padding-bottom: 18px;
+        font-size: 1.125rem;
+        font-weight: 600;
+        color: rgba(43, 45, 66, 1);
+    }
+
+    &_no_rotate {
+        transform: rotate(0deg);
+        transition: all 300ms ease;
+    }
+
+    &_rotate {
+        transform: rotate(-90deg);
+        transition: all 300ms ease;
+    }
+
+    &_item {
+
+        &_hidden {
+            width: 100%;
+            padding: 0;
+            margin: auto;
+            height: 0;
+            overflow: hidden;
+            opacity: 1;
+            color: rgba(75, 85, 99, 1);
+            font-size: 1rem;
+            transition: all 400ms ease;
+        }
+
+        &_txt {
+            color: rgba(68, 79, 105, 1);
+            font-size: 1rem;
+            text-align: left;
+            height: 0;
+            overflow: hidden;
+            opacity: 1;
+            transition: all 400ms ease;
+
+            &>p {
+                margin: 0;
+                padding: 0;
+            }
+        }
+
+        &_active {
+            padding: 10px 0px;
+            height: auto;
+            overflow: none;
+            transition: all 500ms ease;
+            padding-bottom: 1.5rem;
+        }
+
+    }
+
+}
+
+
+@media screen and (max-width: 780px) {
+    .FrequentlyAskedQuestionsUI {
+
+        &>h2 {
+            font-size: 1rem;
+            padding-top: 12px;
+            padding-bottom: 12px;
+        }
+
+        &_item {
+            &_txt {
+                &>P {
+                    font-size: .875rem;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,102 @@
+.Community {
+    z-index: 2;
+    position: relative;
+    background: #f6fbff;
+
+    &_wrap {
+        max-width: 1280px;
+        margin: auto;
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+
+        &>h3 {
+            color: #2c3345;
+            font-size: 38px;
+            font-weight: 600;
+            text-align: center;
+            padding: 0;
+            margin: 0;
+        }
+
+        &>p {
+            margin: .5rem 0 1.7rem 0;
+            text-align: center;
+            color: #6e7583;
+            font-size: 1.2rem;
+            font-weight: 400;
+            padding: 0px;
+        }
+
+        &_items_cont {
+            max-width: 600px;
+            margin: auto;
+
+            &_items {
+                display: flex;
+                justify-content: space-between;
+                gap: .5rem;
+
+                &_item {
+                    padding-top: .5rem;
+                    padding-bottom: .5rem;
+                    padding-left: 1.25rem;
+                    padding-right: 1.25rem;
+                    border-radius: 12px;
+                    background: #fff;
+                    border: 1px solid #ebecef;
+                    display: flex;
+                    align-items: center;
+                    width: 137px;
+
+                    &_txt {
+                        margin-left: 10px;
+                        font-size: .75rem;
+                    }
+
+                    &_svg>svg {
+                        opacity: .7;
+                        width: 26px;
+                        height: 26px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1290px) {
+
+    .Community {
+        &_wrap {
+            padding-left: 1.5rem;
+            padding-right: 1.5rem;
+        }
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .Community {
+
+        &_wrap {
+           
+            &>h3 {
+                font-size: 28px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .Community {
+
+
+        &_wrap {
+            &_items_cont {
+                &_items {
+                    flex-wrap: wrap;
+                    justify-content: center;
+                }
+            }
+        }
+    }
+}

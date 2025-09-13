@@ -1,0 +1,198 @@
+.HeaderPF {
+
+    backdrop-filter: blur(16px);
+    position: fixed;
+    width: 100%;
+    z-index: 50;
+    box-sizing: border-box;
+    background: hsl(0, 0%, 100%, .7);
+    border-bottom: 1px solid #d5d8de;
+
+    &_wrap {
+        max-width: 1280px;
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+        justify-content: space-between;
+        height: 64px;
+        display: flex;
+        position: relative;
+        margin: auto;
+
+        &_logo {
+
+            display: flex;
+            align-items: center;
+
+            &>a {
+                text-decoration: none;
+            }
+
+            &_wrap {
+                display: flex;
+                align-items: center;
+
+                &_logo {
+                    margin-right: 10px;
+
+                    &>img {
+                        width: 25px;
+                    }
+                }
+
+                &_txt {
+                    font-size: 20px;
+                    font-weight: 800;
+                    color: #151B28;
+                }
+            }
+
+
+        }
+
+        &_menu {
+
+            display: flex;
+            align-items: center;
+            width: 100%;
+            max-width: 700px;
+
+            &_items {
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+
+
+                &_item {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    font-size: 1rem;
+                    grid-gap: .5rem;
+                    font-weight: 500;
+                    padding-top: .25rem;
+                    padding-bottom: .25rem;
+                    padding-left: .5rem;
+                    padding-right: .5rem;
+                    border-radius: .75rem;
+                    color: rgba(107, 114, 128, 1);
+                    cursor: pointer;
+
+
+                }
+
+                &_item:hover {
+                    color: rgba(13, 118, 110, 1);
+                    background: rgba(248, 250, 252, 1);
+                }
+
+
+            }
+        }
+
+        &_profile {
+            display: flex;
+            align-items: center;
+
+            &>button {
+                display: flex;
+                align-items: center;
+                grid-gap: .5rem;
+                font-size: .875rem;
+                color: rgba(107, 114, 128, 1);
+                font-weight: 400;
+                padding-left: 1rem;
+                padding-right: 1rem;
+                background: rgba(248, 250, 252, 1);
+                border-radius: 12px;
+                border: none;
+                height: 2.5rem;
+                cursor: pointer;
+            }
+
+            &>button:hover {
+                color: rgba(13, 118, 110, 1);
+                background: rgba(248, 250, 252, 1);
+            }
+        }
+
+        &_w {
+            position: absolute;
+            top: 55px;
+            right: 1.5rem;
+            border-radius: 14px;
+            width: 134px;
+            box-shadow: 0px 0px 15px 0px rgb(0 0 0/0.03), 0px 2px 30px 0px rgb(0 0 0/0.08), 0px 0px 1px 0px rgb(0 0 0/0.3);
+            background: #ffffff;
+            padding: .5rem;
+            box-sizing: border-box;
+
+            &_ul {
+                position: relative;
+                display: flex;
+                flex-direction: column;
+                grid-gap: .125rem;
+
+                &_li {
+                    padding-left: .5rem;
+                    padding-right: .5rem;
+                    border-radius: 8px;
+                    padding-top: .375rem;
+                    padding-bottom: .375rem;
+                    cursor: pointer;
+                    font-size: .875rem;
+                    color: #000;
+
+                    & > a {
+                        text-decoration: none;
+                        color: #000;
+                    }
+                }
+
+                &_li:nth-child(1) {
+                        display: none;
+                    }
+
+                &_li:hover {
+                    color: rgba(13, 118, 110, 1);
+                    background: rgba(248, 250, 252, 1);
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1024px) {
+
+    .HeaderPF {
+        &_wrap {
+
+            &_menu {
+                display: none;
+            }
+            &_w {
+                &_ul {
+                    &_li:nth-child(1) {
+                        display: block;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 640px) {
+
+    .HeaderPF {
+        &_wrap {
+
+            &_profile {
+                & > button {
+                    & > span {
+                        display: none;
+                    }
+                }
+            }
+        }
+    }
+}

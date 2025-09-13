@@ -1,0 +1,55 @@
+.Marquee {
+
+    margin-top: 6rem;
+    margin-bottom: 4rem;
+
+    &_wrap {
+        max-width: 1280px;
+        margin: auto;
+        overflow: hidden;
+        mask-image: linear-gradient(to right, #000, #000, transparent 0, #000 300px, #000 calc(100% - 300px), transparent);
+
+
+        &_cont {
+            grid-gap: 40px;
+            display: flex;
+            align-items: stretch;
+
+
+            &_item {
+
+                &>svg {
+                    color: #638FB1;
+                    height: 20px;
+                }
+            }
+        }
+
+        &_animate {
+            animation: marquee 15s infinite linear;
+        }
+    }
+
+}
+
+
+
+@keyframes marquee {
+    0% {
+        transform: translateX(0%);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+
+}
+
+
+@media screen and (max-width: 780px) {
+    .Marquee {
+
+        margin-top: 2.4rem;
+        margin-bottom: 0rem;
+    }
+}

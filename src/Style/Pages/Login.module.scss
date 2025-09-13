@@ -1,0 +1,96 @@
+
+
+.Login {
+     z-index: 2;
+    position: relative;
+
+    &_wrap {
+        max-width: 380px;
+        margin: auto;
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+
+        &_cont {
+
+            & > h1 {
+                font-weight: 600;
+                margin: 0;
+                font-size: 1.875rem;
+                padding-bottom: 1.5rem;
+            }
+
+            &_form {
+                &_label {
+                    color: #0d0d0e;
+                    font-size: 1rem;
+                }
+
+                &_input {
+
+                    & > input {
+                        width: 100%;
+                        box-sizing: border-box;
+                        border: 2px solid #e4e4e7;
+                        border-radius: 14px;
+                        height: 40px;
+                        font-size: 1rem;
+                        margin-top: 15px;
+                        padding: 0px 10px;
+                    }
+                }
+
+                &_but {
+                    & > button {
+                        margin-top: 15px;
+                        width: 100%;
+                        box-sizing: border-box;
+                        height: 40px;
+                        font-size: 1rem;
+                        background: #7eb6f6;
+                        color: #fff;
+                        border: none;
+                        border-radius: 14px;
+                        margin-bottom: 25px;
+                    }
+                }
+
+                &_error {
+                    &_message {
+                        font-size: 13px;
+                        color: #f31260;
+                        margin-top: 4px;
+                    }
+                }
+
+                &_suc {
+                    &_message {
+                        font-size: 13px;
+                        color: #105b00;
+                        margin-top: 4px;
+                    }
+                }
+
+            }
+
+            &_nh_ac {
+                font-size: 1rem;
+                font-weight: 400;
+                text-align: center;
+                & > a {
+                    color: #1c7eef;
+                    text-decoration: none;
+                } 
+            }
+
+        }
+    }
+}
+
+@media screen and (max-width: 1290px) {
+    .Login {
+        &_wrap {
+            padding-left: 1.5rem;
+            padding-right: 1.5rem;
+        }
+    }
+}

@@ -1,0 +1,99 @@
+.Panel {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    background: #ffffff;
+    right: -100%;
+    width: 50%;
+    z-index: 100;
+    height: 100%;
+    border-left: 1px solid #f0f1f2;
+    transition: all 600ms ease;
+
+    &_open {
+        right: 0;
+        transition: all 600ms ease;
+    }
+
+    &_wrap {
+        position: relative;
+        padding: 4rem 1.5rem 1.5rem 1.5rem;
+
+        &_nav {
+            padding-top: .75rem;
+            padding-bottom: 1.5rem;
+
+            &_item {
+                padding-top: .5rem;
+                line-height: 1.75rem;
+                padding-bottom: .5rem;
+                font-size: 1rem;
+                font-weight: 400;
+                color: rgba(107, 114, 128, 1);
+                transition: all 200ms ease;
+                border-radius: .5rem;
+                cursor: pointer;
+            }
+
+            &_item:hover {
+                transition: all 200ms ease;
+                background: rgba(249, 250, 251, 1);
+            }
+        }
+
+        &_line {
+            width: 100%;
+            border-top: 1px solid #f0f1f2;
+        }
+
+        &_buttons {
+            margin-top: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            grid-gap: .75rem;
+
+            &>a {
+                font-size: 1.125rem;
+                text-decoration: none;
+                padding-left: 1.5rem;
+                padding-right: 1.5rem;
+                border: 2px solid rgba(13, 118, 110, 1);
+                border-radius: 8px;
+                box-sizing: border-box;
+                height: 60px;
+                justify-content: center;
+                align-items: center;
+                display: flex;
+                transition: all 200ms ease;
+            }
+
+            &>a:nth-child(1) {
+    
+                color: rgba(13, 118, 110, 1);
+            }
+
+            &>a:nth-child(2) {
+
+                background: rgba(13, 118, 110, 1);
+                color: #fff;
+            }
+            &>a:nth-child(2):hover {
+                opacity: .8;
+                transition: all 200ms ease;
+            }
+
+            &>a:nth-child(1):hover {
+                background: rgba(13, 118, 110, 1);
+                color: #fff;
+                transition: all 200ms ease;
+            }
+        }
+    }
+}
+@media screen and (max-width: 750px) {
+
+    .Panel {
+        width: 100%;
+
+    }
+}

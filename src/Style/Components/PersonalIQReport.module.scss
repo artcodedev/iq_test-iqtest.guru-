@@ -1,0 +1,130 @@
+.PersonalIQReport {
+    margin-top: 2rem;
+
+    &_wrap {
+        padding-bottom: 1.5rem;
+        padding-top: 1.75rem;
+        max-width: 1280px;
+        margin: auto;
+        background: #fff;
+        border-radius: 14px;
+        box-shadow: 0px 0px 15px 0px rgb(0 0 0/0.03), 0px 2px 30px 0px rgb(0 0 0/0.08), 0px 0px 1px 0px rgb(0 0 0/0.3);
+
+        &_section {
+            padding-left: 1.5rem;
+            padding-right: 1.5rem;
+
+            &_title {
+                display: flex;
+                justify-content: start;
+                align-items: center;
+                grid-gap: .75rem;
+
+                &>img {
+                    width: 28px;
+                    height: 28px;
+                }
+
+                &>p {
+                    margin: 0px;
+                    font-weight: 600;
+                    font-size: 24px;
+                    color: #1e293b;
+                }
+            }
+
+            &_txt {
+                margin-top: 36px;
+
+                &>p {
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    margin: 0;
+                    color: #2e3849;
+                }
+            }
+
+            &_blur {
+                margin-top: 36px;
+                position: relative;
+                padding: 10px 0px;
+
+                &_cont {
+                    position: absolute;
+                    inset: 0px;
+                    backdrop-filter: blur(4px);
+
+                    &_wr {
+                        &>div {
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            color: #0d766e;
+                            flex-direction: column;
+
+                            &>svg {
+                                width: 22px;
+                                height: 22px;
+                            }
+
+                            &>div {
+                                font-size: .75rem;
+                                font-weight: 700;
+                                line-height: 1rem;
+                                margin-top: .375rem;
+                                max-width: 155px;
+                                text-align: center;
+                            }
+                        }
+                    }
+                }
+
+                &>p {
+                    margin: 0;
+                    font-size: 17px;
+                    font-weight: 400;
+                    line-height: 1.25;
+                    color: #2e3849;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 750px) {
+    .PersonalIQReport {
+        &_wrap {
+            margin-left: 1.5rem;
+            margin-right: 1.5rem;
+
+            &_section {
+                &_txt {
+                    margin-top: .875rem;
+
+                    &>P {
+                        font-size: .875rem;
+                    }
+                }
+
+                &_blur {
+                    margin-top: .875rem;
+                    &>p {
+                        font-size: .875rem;
+                    }
+                }
+
+            }
+        }
+    }
+}
+
+    @media screen and (max-width: 1290px) {
+        .PersonalIQReport {
+            &_wrap {
+                margin-left: 1.5rem;
+                margin-right: 1.5rem;
+
+            }
+        }
+    }

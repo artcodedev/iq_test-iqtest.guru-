@@ -1,0 +1,252 @@
+.Games {
+
+    &_wrap {
+        max-width: 1280px;
+        margin: auto;
+        padding-top: 6.5rem;
+        padding-bottom: 3.5rem;
+        grid-gap: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+
+        &>h1 {
+            margin: 0;
+            line-height: 2.25rem;
+            font-size: 1.875rem;
+            font-weight: 600;
+        }
+
+        &_menu {
+            display: flex;
+            padding: .25rem;
+            gap: .75rem;
+            flex-wrap: nowrap;
+            box-sizing: border-box;
+            overflow: auto;
+            margin: -.25rem;
+            width: 100%;
+
+            &_ct {
+                width: 100%;
+                min-width: 100%;
+                overflow: auto;
+                display: flex;
+                min-width: 1010px;
+                grid-gap: .75rem;
+
+                &_item {
+                    padding-left: 1rem;
+                    padding-right: 1rem;
+                    padding-top: .5rem;
+                    padding-bottom: .5rem;
+                    font-size: 1rem;
+                    color: rgba(44, 51, 69, 1);
+                    border: 1px solid rgba(226, 232, 240, 1);
+                    border-radius: 9999px;
+                    cursor: pointer;
+                }
+
+                &_active {
+                    background: #0d766e;
+                    color: #fff;
+                }
+            }
+
+
+        }
+
+        &_games {
+
+            row-gap: 1.5rem;
+            column-gap: 2rem;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            display: grid;
+
+            &_game {
+                border-radius: 1.5rem;
+                border: 1px solid rgba(226, 232, 240, 1);
+                background: #fff;
+                overflow: hidden;
+                justify-content: space-between;
+                display: flex;
+                flex-direction: column;
+
+                &_img {
+                    &>img {
+                        width: 100%;
+                        height: 100%;
+                    }
+                }
+
+                &_data {
+                    padding: 1.5rem;
+                    display: flex;
+                    grid-gap: 1rem;
+                    flex-direction: column;
+                    height: 100%;
+
+                    &_title {
+                        display: flex;
+                        grid-gap: .75rem;
+                        justify-content: space-between;
+
+                        &_time {
+                            display: none;
+                        }
+
+                        &_t {
+                            width: 100%;
+
+                            &>div:nth-child(1) {
+                                font-size: 1.125rem;
+                                font-weight: 500;
+                            }
+
+                            &>div:nth-child(2) {
+
+                                &>span:nth-child(1) {
+                                    font-size: 15px;
+                                }
+
+
+                                &>span:nth-child(2) {
+                                    font-size: .75rem;
+                                    margin-left: .25rem;
+                                    font-weight: 500;
+                                }
+
+                                &>span:nth-child(3) {
+                                    font-size: .75rem;
+                                    margin-left: .25rem;
+                                    font-weight: 500;
+                                    color: rgba(113, 113, 122, 1);
+                                }
+
+                            }
+
+                            &>div:nth-child(3) {
+                                font-size: .875rem;
+                                color: rgba(75, 85, 99, 1);
+                            }
+                        }
+
+                        &>img {
+                            width: 64px;
+                            height: 64px;
+                            border-radius: 10px;
+                        }
+                    }
+
+                    &>p {
+                        margin: 0px;
+                        color: #475569;
+                        font-size: 1rem;
+                        height: 100%;
+                    }
+
+                    &_play {
+                        &>a {
+                            text-decoration: none;
+
+                            &>button {
+                                width: 100%;
+                                height: 48px;
+                                display: flex;
+                                justify-content: center;
+                                align-items: center;
+                                background: #0d766e;
+                                color: #fff;
+                                font-size: 1rem;
+                                border: none;
+                                border-radius: .75rem;
+                                cursor: pointer;
+                                transition: all 200ms ease;
+                            }
+
+                            &>button:hover {
+                                transition: all 200ms ease;
+                                opacity: .8;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+@media screen and (max-width: 1290px) {
+    .Games {
+        &_wrap {
+            padding-left: 1.5rem;
+            padding-right: 1.5rem;
+
+        }
+    }
+}
+
+
+@media screen and (max-width: 1024px) {
+    .Games {
+        &_wrap {
+            padding-left: 1.5rem;
+            padding-right: 1.5rem;
+
+            &_games {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 770px) {
+    .Games {
+        &_wrap {
+            padding-left: 1.5rem;
+            padding-right: 1.5rem;
+
+            &_games {
+                width: 100%;
+                grid-template-columns: repeat(1, minmax(0, 1fr));
+
+                &_game {
+                    &_img {
+                        display: none;
+
+                        &>img {
+                            width: 100%;
+                            height: 100%;
+                        }
+                    }
+
+                    &_data {
+                        &>p {
+                            font-size: 11px;
+                        }
+
+                        &_title {
+                            &_time {
+                                display: flex;
+                                justify-content: end;
+                                min-width: 55px;
+                                grid-gap: .25rem;
+
+                                &>svg {
+                                    width: 15px;
+                                    height: 15px;
+                                }
+
+                                &>span {
+                                    font-size: 11px;
+                                    color: rgba(64, 64, 64, 1);
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

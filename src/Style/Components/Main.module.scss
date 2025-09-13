@@ -1,0 +1,22 @@
+.Main {
+
+    position: relative;
+
+    &_hv {height: 100vh;}
+    // height: 100vh;
+    // &_wrap {
+    //     max-width: 1280px;
+    //     margin: auto;
+    // }
+
+
+}
+
+// @media screen and (max-width: 1290px) {
+//     .Main {
+//         &_wrap {
+//             padding-left: 1.5rem;
+//             padding-right: 1.5rem;
+//         }
+//     }
+// }

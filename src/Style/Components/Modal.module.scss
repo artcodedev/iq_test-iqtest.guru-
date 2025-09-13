@@ -1,0 +1,190 @@
+.Modal {
+    position: fixed;
+    inset: 0;
+    background: #333b4bcb;
+    z-index: 100;
+
+    &_wrap {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        &_cont {
+            padding: 1.5rem;
+            background: #fff;
+            border-radius: 14px;
+            box-shadow: 0px 0px 15px 0px rgb(0 0 0/0.03), 0px 2px 30px 0px rgb(0 0 0/0.08), 0px 0px 1px 0px rgb(0 0 0/0.3);
+            width: 100%;
+            max-width: 500px;
+            height: 100%;
+            max-height: 330px;
+            display: flex;
+            justify-content: space-between;
+            align-content: space-between;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.4rem;
+
+            &_step {
+
+                display: flex;
+                align-items: center;
+                gap: .3rem;
+                width: 100%;
+                max-width: 400px;
+
+
+                &_active {
+                    width: 25px;
+                    height: 25px;
+                    min-width: 25px;
+                    min-height: 25px;
+                    border-radius: 50%;
+                    background: #2563eb;
+                    color: #fff;
+                    box-sizing: border-box;
+                    padding: 4px;
+                }
+
+                &_line {
+                    border-bottom: 3px solid #AED5EF;
+                    width: 100%;
+                    height: 3px;
+                }
+
+                &_now_active {
+                    width: 25px;
+                    height: 25px;
+                    min-width: 25px;
+                    min-height: 25px;
+                    border-radius: 50%;
+                    border: 3px solid #2563eb;
+                    box-sizing: border-box;
+                    background: #fff;
+                    padding: 4px;
+
+                    &>div {
+                        background: #2563eb;
+                        border-radius: 50%;
+                        width: 100%;
+                        height: 100%;
+                    }
+                }
+
+                &_no_active {
+                    width: 25px;
+                    height: 25px;
+                    min-width: 25px;
+                    min-height: 25px;
+                    border-radius: 50%;
+                    border: 3px solid #AED5EF;
+                    color: #fff;
+                    box-sizing: border-box;
+                    padding: 4px;
+                }
+            }
+
+            &_main {
+
+                display: flex;
+                gap: 1rem;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+
+                & > div {
+                    font-size: 60px;
+                }
+
+
+                &>svg {
+                    height: 40px;
+                    width: 40px;
+                    color: #2563eb;
+                }
+
+                &>h1 {
+                    margin: 0;
+                    font-size: 1.7rem;
+
+                    &>span {
+                        color: #2563eb;
+                    }
+                }
+
+                &>P {
+                    text-align: center;
+                    margin: 0;
+                    font-size: 20px;
+                }
+            }
+
+            &_but {
+                display: flex;
+                gap: .7rem;
+                width: 100%;
+
+                &>button {
+                    border-radius: 12px;
+                    height: 55px;
+                    width: 100%;
+                    border: none;
+                    font-size: 1rem;
+                    font-weight: 500;
+                    cursor: pointer;
+                }
+
+                &>button:nth-child(1) {
+                    color: #000;
+                    background: #EBEEFB;
+                    max-width: 95px;
+
+                }
+
+                &>button:nth-child(2) {
+                    color: #ffffff;
+                    background: rgba(13, 118, 110, 1);
+
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .Modal {
+        &_wrap {
+
+            &_cont {
+                margin-left: 1.5rem;
+                margin-right: 1.5rem;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .Modal {
+        &_wrap {
+
+            &_cont {
+                margin-left: 1.5rem;
+                margin-right: 1.5rem;
+
+                &_main {
+
+                    & > h1 {
+                        font-size: 1.5rem;
+                    }
+
+                    & > P {
+                        font-size: 17px;
+                    }
+                }
+            }
+        }
+    }
+}

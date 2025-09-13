@@ -1,0 +1,48 @@
+.SelectUI {
+    width: 100%;
+    &_wrap {
+        width: 100%;
+        position: relative;
+
+        &_but {
+            width: 100%;
+            &>button {
+                
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                background: #fff;
+                width: 100%;
+                padding-left: .75rem;
+                padding-right: .75rem;
+                border-radius: 14px;
+                border: 2px solid hsl(240 5.88% 90%);
+                height: 2.5rem;
+                width: 100%;
+
+                & > svg {
+                    color: #030303;
+                }
+
+                & > svg:nth-child(1) {
+                    min-width: 18px;
+                    height: 18px;
+                    margin-right: 7px;
+                }
+                & > svg:nth-child(2) {
+                    min-width: 20px;
+                    height: 20px;
+                    margin-right: 7px;
+                }
+
+                & > span {
+                    width: 100%;
+                    text-align: left;
+                    font-size: 0.875rem;
+                    line-height: 1.25rem;
+                    color: #030303;
+                }
+            }
+        }
+    }
+}

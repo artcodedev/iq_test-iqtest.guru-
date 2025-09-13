@@ -1,0 +1,66 @@
+.MobileMenu {
+    backdrop-filter: blur(16px);
+    position: fixed;
+    width: 100%;
+    z-index: 50;
+    box-sizing: border-box;
+    background: hsl(0, 0%, 100%, .7);
+    border-top: 1px solid #d5d8de;
+    bottom: 0px;
+    display: none;
+
+    &_wrap {
+        max-width: 1280px;
+        padding-top: .5rem;
+        padding-bottom: .5rem;
+        padding-left: .75rem;
+        padding-right: .75rem;
+        justify-content: space-between;
+        height: 64px;
+        display: flex;
+        position: relative;
+        box-sizing: border-box;
+
+        &_items {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            &>a {
+                opacity: .5;
+                text-decoration: none;
+                font-weight: 600;
+                font-size: .75rem;
+                line-height: .9;
+                color: rgba(107, 114, 128, 1);
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                grid-gap: .25rem;
+
+                & > div  {
+                    display: flex;
+                    grid-gap: .5rem;
+                    flex-direction: column;
+                    align-items: center;
+                }
+                
+            }
+
+            &_items {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+        }
+    }
+}
+
+@media screen and (max-width: 1024px) {
+
+    .MobileMenu {
+        display: block;
+    }
+}

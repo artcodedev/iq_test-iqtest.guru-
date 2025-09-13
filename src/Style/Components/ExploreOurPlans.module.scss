@@ -1,0 +1,208 @@
+.ExploreOurPlans {
+    z-index: 2;
+    position: relative;
+
+    &_wrap {
+        max-width: 1280px;
+        margin: auto;
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+
+        &>h3 {
+            color: #2c3345;
+            font-size: 38px;
+            font-weight: 600;
+            text-align: center;
+            padding: 0;
+            margin: 0;
+        }
+
+        &>p {
+            margin: .5rem 0 1.7rem 0;
+            text-align: center;
+            font-size: 1rem;
+            font-weight: 400;
+            padding: 0px;
+        }
+
+        &_p {
+            text-align: center;
+            font-size: .875rem;
+            font-weight: 400;
+            color: #343434;
+            margin-top: 1rem;
+
+            &>a {
+                color: #343434;
+            }
+        }
+
+        &_cont {
+            margin-top: 3rem;
+
+
+            &_item {
+
+                display: flex;
+                justify-content: center;
+                gap: 1rem;
+                
+
+                &_wrap {
+                    display: flex;
+                    flex-direction: column;
+                    box-sizing: border-box;
+                    width: 50%;
+                    padding: .75rem;
+                    border-radius: 14px;
+                    background: #ffffff;
+                    max-width: 362px;
+                    transition: all 300ms ease;
+                    cursor: pointer;
+                    border: 1px solid rgba(243, 244, 246, 1);
+                    box-shadow: 0px 0px 15px 0px rgb(0 0 0/0.03), 0px 2px 30px 0px rgb(0 0 0/0.08), 0px 0px 1px 0px rgb(0 0 0/0.3);
+
+                    &_title {
+                        padding: .75rem .75rem 1.5rem .75rem;
+                        font-weight: 500;
+                        font-size: 1.125rem;
+                    }
+
+                    &_line {
+                        width: 100%;
+                        border-top: 1px solid #000;
+                    }
+
+                    &_cont {
+                        padding: .75rem;
+                        flex: 1 1 auto;
+
+                        &_nw {
+                            margin-top: 1.5rem;
+                            margin-bottom: 1rem;
+
+                            &_item {
+                                display: flex;
+                                align-items: center;
+                                padding: 5px 0px;
+
+                                &>svg {
+                                    color: #006fee;
+                                }
+
+                                &>p {
+                                    margin: 0;
+                                    margin-left: 10px;
+                                    // font-size: 1.1rem;
+                                    font-weight: 400;
+                                    color: #71717a;
+                                }
+                            }
+                        }
+
+                        &_price {
+                            &>span:nth-child(1) {
+                                font-weight: 600;
+                                font-size: 2.441rem;
+                            }
+
+                            &>span:nth-child(2) {
+                                font-weight: 500;
+                                font-size: 0.875rem;
+                                color: #ababb3;
+                            }
+                        }
+
+                        &_but {
+
+                            &>a {
+                                text-decoration: none;
+
+                                &>button {
+                                    width: 100%;
+                                    height: 42px;
+                                    background: #0d766e;
+                                    color: #fff;
+                                    border: none;
+                                    border-radius: 8px;
+                                    margin-top: .75rem;
+                                    margin-bottom: .75rem;
+                                    font-size: 1rem;
+                                    font-weight: 400;
+                                    cursor: pointer;
+                                }
+
+                                &>button:hover {
+                                    background: #0d766dd3;
+                                }
+                            }
+
+                        }
+                    }
+                }
+
+                &_wrap:hover {
+                    transform: scale(1.06);
+                    transition: all 300ms ease;
+                    box-shadow: none;
+                }
+            }
+        }
+    }
+}
+
+
+@media screen and (max-width: 690px) {
+    .ExploreOurPlans {
+        &_wrap {
+            padding-left: 1.5rem;
+            padding-right: 1.5rem;
+
+            &>h3 {
+                font-size: 28px;
+            }
+
+            &_cont {
+                &_item {
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;
+
+                    &_wrap {
+
+                        width: 100%;
+
+                        &_cont {
+
+                            &_but {
+                                &>a>button {
+                                    margin-bottom: 4px;
+                                }
+                            }
+
+                            &_nw {
+
+                                &_item {
+                                    &>p {
+                                        font-size: 1rem;
+                                        line-height: 1.5;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1290px) {
+    .ExploreOurPlans {
+        &_wrap {
+            padding-left: 1.5rem;
+            padding-right: 1.5rem;
+
+        }
+    }
+}

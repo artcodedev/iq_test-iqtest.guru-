@@ -1,0 +1,205 @@
+.Footer {
+
+    background: #001b36;
+
+    padding: 4rem 0px;
+
+    &_wrap {
+        max-width: 1280px;
+        margin: auto;
+
+        &_line {
+            width: 100%;
+            border-top: 1.5px solid #6b7280;
+        }
+
+        &_h {
+
+            &_item:nth-child(2) {
+                width: 190px;
+            }
+
+            display: flex;
+            justify-content: space-between;
+
+            &_support {
+                font-size: 1.125rem;
+                font-weight: 600;
+                margin-bottom: 1rem;
+                color: #fff;
+            }
+
+            &_cancel {
+                &>a {
+                    text-decoration: none;
+                    font-weight: 500;
+                    color: #fff;
+                    font-size: 1rem;
+
+                }
+            }
+
+            &_but_support {
+                font-size: .875rem;
+                padding-top: .5rem;
+                padding-bottom: .5rem;
+                padding-left: 1rem;
+                padding-right: 1rem;
+                border: 2px solid #fff;
+                border-radius: 9999px;
+                margin-top: .75rem;
+                margin-bottom: .75rem;
+
+
+                &>a {
+                    color: #fff;
+                    text-decoration: none;
+                    display: flex;
+                    font-weight: 500;
+                    font-size: .875rem;
+                }
+
+                &>a>svg {
+                    width: 22px;
+                    margin-right: 13px;
+                }
+
+            }
+
+            &_but_support:hover {
+                background: #fff;
+
+                &>a {
+                    color: #000;
+                }
+            }
+
+
+            &_logo {
+
+                display: flex;
+                align-items: center;
+
+                &_txt {
+                    font-size: 28px;
+                    color: #fff;
+                    font-weight: 800;
+                    margin-left: 10px;
+                }
+            }
+
+            &_social {
+                display: flex;
+                margin-top: 1.4rem;
+
+                &_item {
+                    width: 25px;
+                    margin-right: 15px;
+                    color: #fff;
+                }
+            }
+
+            &_txt {
+                color: #fff;
+                margin-top: 2rem;
+                font-size: 1rem;
+            }
+
+            &_menu {
+                margin-top: 1.75rem;
+                margin-bottom: 1.75rem;
+                display: flex;
+
+                &_item {
+                    margin-right: 20px;
+
+                    &>a {
+                        text-decoration: none;
+                        font-weight: 600;
+                        color: #fff;
+                        font-size: 1rem;
+                        cursor: pointer;
+
+                    }
+                }
+            }
+        }
+
+        &_l {
+            &_copyright {
+                &_payment {
+                    display: flex;
+                    justify-content: start;
+                    align-items: center;
+
+                    &>svg {
+                        margin-right: 10px;
+                    }
+                }
+
+                &_txt {
+                    font-size: 15px;
+                    color: #fff;
+                }
+            }
+        }
+    }
+
+}
+
+
+@media screen and (max-width: 1290px) {
+    .Footer {
+        &_wrap {
+
+            padding-left: 1.5rem;
+            padding-right: 1.5rem;
+
+        }
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .Footer {
+        &_wrap {
+
+            &_line {
+                display: none;
+            }
+
+            &_h {
+                &_menu {
+                    display: block;
+
+                    &_item {
+                        margin-top: 6px;
+                    }
+                }
+            }
+
+            &_l {
+                margin-top: 2rem;
+            }
+
+        }
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    .Footer {
+        &_wrap {
+
+            &_line {
+                margin-top: 30px;
+                display: block;
+            }
+
+            &_h {
+
+                display: block;
+            }
+
+        }
+    }
+}

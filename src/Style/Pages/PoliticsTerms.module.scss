@@ -1,0 +1,106 @@
+.PoliticsTerms {
+    z-index: 2;
+    position: relative;
+
+    &_wrap {
+        max-width: 1280px;
+        margin: auto;
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+
+
+
+        &_cont {
+
+            &_link {
+                color: rgba(59, 130, 246, 1.0);
+                text-decoration: underline;
+                font-weight: 500;
+            }
+
+            &>h1 {
+                font-size: 26px;
+                margin: 0;
+                padding-top: 1em;
+            }
+
+            &>h2 {
+                color: #111827;
+                font-weight: 700;
+                font-size: 1.5em;
+                line-height: 1.3333333;
+            }
+
+            &>ol {
+                list-style-type: decimal;
+                padding-inline-start: 1.375em;
+
+                &>li {
+                    margin-top: 1.1em;
+
+                    &>a {
+                        color: #171718;
+                    }
+
+                    &>p {
+                        &>a {
+                            color: #171718;
+                        }
+                    }
+                }
+            }
+
+            &>p {
+                margin-top: 1.25em;
+                margin-bottom: 1.25em;
+            }
+
+            &>ul {
+                &>li {
+                    padding-inline-start: .375em;
+                    margin-top: 1.3em;
+                }
+            }
+        }
+
+        &>a {
+            text-decoration: none;
+
+            &>button {
+                // padding-left: .75rem;
+                padding-right: .75rem;
+                display: flex;
+                align-items: center;
+                justify-content: start;
+                margin: 0;
+                border: none;
+                background: none;
+                font-size: 1.1rem;
+                font-weight: 500;
+                // min-width: 4rem;
+                height: 2rem;
+                cursor: pointer;
+
+                &>svg {
+                    margin-right: 7px;
+                }
+            }
+
+            &>button:hover {
+                border-radius: 8px;
+                background: rgb(228, 228, 228);
+            }
+        }
+    }
+}
+
+
+@media screen and (max-width: 1290px) {
+    .PoliticsTerms {
+        &_wrap {
+            padding-left: 1.5rem;
+            padding-right: 1.5rem;
+
+        }
+    }
+}

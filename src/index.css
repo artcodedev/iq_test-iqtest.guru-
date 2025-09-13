@@ -1,0 +1,19 @@
+body {
+  font-family: system-ui;
+  padding: 0;
+  margin: 0;
+  min-width: 350px;
+}
+
+canvas {
+  /* width: 100% !important; */
+  /* height: 450px; */
+}
+
+label .outlined-basic-label:focus {
+  top: 0px !important;
+}
+
+#outlined-basic {
+  color: #000 !important;
+}

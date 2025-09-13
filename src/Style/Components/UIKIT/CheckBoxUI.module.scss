@@ -1,0 +1,27 @@
+
+
+.CheckBoxUI {
+
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 8px;
+    border: 2px solid #d4d4d8;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+    &_check {
+        background: #006fee;
+        border: 2px solid #006fee;
+        transition: all 400ms ease;
+    }
+
+    & > svg {
+        width: 1.25rem;
+        height: 1rem;
+        color: #fff;
+        transition: all 400ms ease;
+    }
+}

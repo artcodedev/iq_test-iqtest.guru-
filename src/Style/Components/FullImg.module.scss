@@ -1,0 +1,365 @@
+.FullImg {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.699);
+    z-index: 100;
+
+    &_wrap {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        &_img {
+
+            max-width: 900px;
+            position: relative;
+            padding: 2rem;
+
+
+
+            &_test {
+                color: #0070f3;
+                position: absolute;
+                font-weight: bold;
+                font-size: 2.4rem;
+                top: 52%;
+                left: calc(50% - 38%);
+            }
+
+            &_name {
+                position: absolute;
+                color: #3F4158;
+                font-weight: bold;
+                font-size: 2.4rem;
+                top: 38%;
+                left: calc(50% - 38%);
+            }
+
+
+            &_date {
+                position: absolute;
+                color: #3F4158;
+                font-weight: bold;
+                font-size: 1rem;
+                bottom: 14%;
+                left: calc(50% - 38%);
+            }
+
+            &_id_cer {
+                font-size: 1rem;
+                bottom: 14%;
+                left: 27%;
+                position: absolute;
+                color: #3F4158;
+                font-weight: bold;
+            }
+
+            &>img {
+                
+                width: 100%;
+                height: 100%;
+            }
+        }
+
+
+
+    }
+}
+
+
+
+@media screen and (max-width: 800px) {
+
+    .FullImg {
+
+        &_wrap {
+            &_img {
+                &_test {
+
+                    font-size: 1.8rem;
+                    left: calc(50% - 37%);
+
+                }
+
+                &_name {
+                    left: calc(50% - 37%);
+                    font-size: 1.8rem;
+                    top: 40%;
+
+                }
+
+                &_date {
+                    font-size: 10px;
+                    bottom: 16%;
+                    left: 13%;
+                }
+
+                &_id_cer {
+                    font-size: 10px;
+                    bottom: 16%;
+                    left: 28%;
+                }
+            }
+        }
+    }
+
+}
+
+
+
+@media screen and (max-width: 630px) {
+
+    .FullImg {
+
+        &_wrap {
+            &_img {
+                &_test {
+
+                    font-size: 1rem;
+                    left: calc(50% - 36%);
+
+                }
+
+                &_name {
+                    left: calc(50% - 36%);
+                    font-size: 1rem;
+                    top: 40%;
+
+                }
+            }
+        }
+    }
+
+}
+
+@media screen and (max-width: 530px) {
+
+    .FullImg {
+
+        &_wrap {
+            &_img {
+                &_test {
+
+                    font-size: 1rem;
+                    left: calc(50% - 36%);
+
+                }
+
+                &_name {
+                    left: calc(50% - 36%);
+                    font-size: 1rem;
+                    top: 40%;
+
+                }
+
+                &_date {
+                    left: calc(50% - 36%);
+                    font-size: 7px;
+                    bottom: 18%;
+
+                }
+
+                &_id_cer {
+                    font-size: 7px;
+                    bottom: 18%;
+                    left: 29%;
+                }
+            }
+        }
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .FullImg {
+
+        &_wrap {
+            &_img {
+                &_test {
+
+                    font-size: 1rem;
+                    left: calc(50% - 35%);
+
+                }
+
+                &_name {
+                    left: calc(50% - 35%);
+                    font-size: 1rem;
+                    top: 40%;
+
+                }
+
+                &_date {
+                    left: 15%;
+                    font-size: 6px;
+                    bottom: 18%;
+
+                }
+
+                &_id_cer {
+                    font-size: 6px;
+                    bottom: 18%;
+                    left: 29%;
+                }
+            }
+        }
+    }
+
+}
+
+
+@media screen and (max-width: 430px) {
+
+    .FullImg {
+
+        &_wrap {
+            &_img {
+                &_test {
+
+                    font-size: 1rem;
+                    left: calc(50% - 35%);
+
+                }
+
+                &_name {
+                    left: calc(50% - 35%);
+                    font-size: 1rem;
+                    top: 40%;
+
+                }
+
+                &_date {
+                    left: 15%;
+                    font-size: 6px;
+                    bottom: 19%;
+
+                }
+                &_id_cer {
+                    font-size: 6px;
+                    bottom: 19%;
+                    left: 29%;
+                }
+            }
+        }
+    }
+
+}
+
+@media screen and (max-width: 400px) {
+
+    .FullImg {
+
+        &_wrap {
+            &_img {
+                &_test {
+
+                    font-size: 1rem;
+                    left: calc(50% - 34%);
+
+                }
+
+                &_name {
+                    left: calc(50% - 34%);
+                    font-size: 1rem;
+                    top: 40%;
+
+                }
+
+                &_date {
+                    left: 16%;
+                    font-size: 6px;
+                    bottom: 20%;
+
+                }
+
+                &_id_cer {
+                    font-size: 6px;
+                    bottom: 20%;
+                    left: 30%;
+                }
+            }
+        }
+    }
+
+}
+
+@media screen and (max-width: 380px) {
+
+    .FullImg {
+
+        &_wrap {
+            &_img {
+                &_test {
+
+                    font-size: 1rem;
+                    left: calc(50% - 34%);
+
+                }
+
+                &_name {
+                    left: calc(50% - 34%);
+                    font-size: 1rem;
+                    top: 40%;
+
+                }
+
+                &_date {
+                    left: 16%;
+                    font-size: 6px;
+                    bottom: 20%;
+
+                }
+
+                &_id_cer {
+                    font-size: 6px;
+                    bottom: 20%;
+                    left: 30%;
+                }
+            }
+        }
+    }
+
+}
+
+
+@media screen and (max-width: 330px) {
+
+    .FullImg {
+
+        &_wrap {
+            &_img {
+                &_test {
+
+                    font-size: 1rem;
+                    left: calc(50% - 34%);
+
+                }
+
+                &_name {
+                    left: calc(50% - 34%);
+                    font-size: 1rem;
+                    top: 40%;
+
+                }
+
+                &_date {
+                    left: 16%;
+                    font-size: 6px;
+                    bottom: 20%;
+
+                }
+
+                &_id_cer {
+                    font-size: 6px;
+                    bottom: 20%;
+                    left: 29%;
+                }
+            }
+        }
+    }
+
+}

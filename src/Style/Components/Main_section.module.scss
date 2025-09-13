@@ -1,0 +1,211 @@
+.Main {
+
+    padding-top: 130px;
+    background: linear-gradient(#fff, #e2ecf9 55%, #fff);
+
+    &_gradient {
+        position: absolute;
+        width: 100%;
+        left: 0px;
+        height: 100%;
+        background: linear-gradient(#fff, #d5e6fa 52%, #fff);
+        z-index: 1;
+    }
+
+    &_wrap {
+        max-width: 1280px;
+        margin: auto;
+        z-index: 2;
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        &_txt {
+
+            &>h1 {
+                font-size: 58px;
+                font-weight: 600;
+                line-height: 1.1;
+                margin: 0px;
+
+                &>span {
+                    color: #006fee;
+                }
+            }
+
+            &>a {
+                text-decoration: none;
+            }
+
+            &_but {
+
+                width: 100%;
+                max-width: 306px;
+                height: 60px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                transition: all 250ms ease;
+                padding-left: 1rem;
+                padding-right: 1rem;
+                font-weight: 400;
+                font-size: 1.125rem;
+                margin-bottom: 1.5rem;
+                margin-top: 2rem;
+                border: 2px solid #0d766e;
+                border-radius: 8px;
+                cursor: pointer;
+                background: #0d766e;
+                color: #fff;
+
+                &_txt {
+                    margin-right: 10px;
+                }
+
+                &>svg {
+                    width: .875rem;
+                    height: .875rem;
+                }
+            }
+        }
+
+        &_certificate {
+            max-width: 50%;
+
+            &>img {
+                width: 100%;
+                max-width: 430px;
+                height: 100%;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1290px) {
+
+    .Main {
+        &_wrap {
+            padding-left: 1.5rem;
+            padding-right: 1.5rem;
+        }
+    }
+}
+
+@media screen and (max-width: 1020px) {
+
+    .Main {
+
+        padding-top: 40px;
+
+        &_wrap {
+            grid-gap: 1.25rem;
+
+            &_txt {
+
+                &>h1 {
+                    font-size: 32px;
+
+                }
+            }
+        }
+    }
+
+}
+
+@media screen and (max-width: 760px) {
+
+    .Main {
+
+        padding-top: 40px;
+
+        &_wrap {
+            grid-gap: 1.25rem;
+            display: flex;
+            flex-direction: column-reverse;
+
+            &_certificate {
+                max-width: 100%;
+
+                &>img {
+                    max-height: 300px;
+                }
+            }
+
+            &_txt {
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                width: 100%;
+                max-width: 306px;
+
+                &>a {
+                    min-width: 100%;
+                }
+
+                &>h1 {
+                    font-size: 32px;
+
+                }
+            }
+
+            &_txt {
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+
+                &>h1 {
+                    font-size: 32px;
+
+                }
+            }
+        }
+    }
+
+}
+
+@media screen and (max-width: 640px) {
+
+    .Main {
+
+        padding-top: 24px;
+
+        &_wrap {
+
+            display: flex;
+            flex-direction: column-reverse;
+            grid-gap: 1.25rem;
+
+            &_certificate {
+                max-width: 100%;
+
+                &>img {
+                    width: 100%;
+                    max-width: 280px;
+                    // max-height: 190px;
+                }
+            }
+
+            &_txt {
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                width: 100%;
+                max-width: 306px;
+
+                &>a {
+                    min-width: 100%;
+                }
+
+                &>h1 {
+                    font-size: 32px;
+
+                }
+            }
+        }
+    }
+
+}

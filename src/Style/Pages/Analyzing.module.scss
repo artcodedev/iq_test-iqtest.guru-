@@ -1,0 +1,211 @@
+.Analyzing {
+
+    &_wrap {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+
+
+        &_cont {
+            padding-bottom: 2.75rem;
+            padding-left: 1.5rem;
+            margin-top: 2rem;
+            padding-right: 1.5rem;
+            border-radius: 14px;
+            box-shadow: 0px 0px 15px 0px rgb(0 0 0/0.03), 0px 2px 30px 0px rgb(0 0 0/0.08), 0px 0px 1px 0px rgb(0 0 0/0.3);
+            // margin: auto;
+            max-width: 970px;
+            width: 100%;
+            box-sizing: border-box;
+
+            &>h1 {
+                font-weight: 700;
+                font-size: 2.441rem;
+
+                &>div {
+                    color: #006fee;
+                }
+            }
+
+            &>p {
+                font-size: 1.125rem;
+                color: rgba(113, 113, 122, 1);
+            }
+
+            &_line {
+                margin-top: 1.25rem;
+                margin-bottom: 1rem;
+                border-top: 1px solid rgba(229, 231, 235, 1);
+            }
+
+            &_labels {
+                &_item {
+                    padding-bottom: .7rem;
+                    display: flex;
+                    justify-content: start;
+                    align-items: center;
+
+                    &_label {
+                        color: #0d0d0e;
+                        font-size: 1.1rem;
+                        margin-left: 10px;
+                    }
+                }
+            }
+
+        }
+
+        &_excellent {
+            margin-top: 1rem;
+            &_ct {
+                display: flex;
+                align-items: center;
+                font-size: .875rem;
+
+                &_m {
+                    font-weight: bold;
+                    display: flex;
+                    align-items: center;
+                }
+                &_c {
+                    & > span {
+                        font-weight: bold;
+                    }
+                }
+            }
+        }
+    }
+
+    &_slider {
+        max-width: 970px;
+        margin: auto;
+        box-sizing: border-box;
+        padding-left: 24px;
+        padding-right: 24px;
+        padding-top: 1rem;
+
+        &_reviews {
+            display: flex;
+            justify-content: end;
+             & > svg {
+                width: 120px;
+             }
+        }
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .Analyzing {
+
+        &_wrap {
+            display: flex;
+            justify-content: center;
+
+            &_cont {
+                max-width: 540px;
+
+                &>h1 {
+                    font-weight: 700;
+                    font-size: 1.875rem;
+                    ;
+
+                    &>div {
+                        color: #006fee;
+                    }
+                }
+
+                &>p {
+                    font-size: 1rem;
+                    color: rgba(113, 113, 122, 1);
+                }
+
+
+            }
+        }
+
+        &_slider {
+            max-width: 540px;
+        }
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .Analyzing {
+
+        &_wrap {
+            display: flex;
+            justify-content: center;
+
+            &_cont {
+                max-width: 480px;
+                box-shadow: none;
+
+                &>h1 {
+                    font-weight: 700;
+                    font-size: 1.875rem;
+                    ;
+
+                    &>div {
+                        color: #006fee;
+                    }
+                }
+
+                &>p {
+                    font-size: 1rem;
+                    color: rgba(113, 113, 122, 1);
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .Analyzing {
+
+        &_wrap {
+            display: flex;
+            justify-content: center;
+            padding-left: 1rem;
+            padding-right: 1rem;
+
+            &_cont {
+                max-width: 100%;
+                width: 100%;
+                box-shadow: none;
+
+                &_excellent {
+                    &_ct {
+                        display: block;
+                    }
+                }
+
+                &>h1 {
+                    font-weight: 700;
+                    font-size: 1.875rem;
+                    ;
+
+                    &>div {
+                        color: #006fee;
+                    }
+                }
+
+                &>p {
+                    font-size: 1rem;
+                    color: rgba(113, 113, 122, 1);
+                }
+            }
+             &_excellent {
+                &_ct {
+                    display: block;
+                }
+            }
+        }
+
+        &_slider {
+            margin-left: 1.5rem;
+            margin-right: 1.5rem;
+            max-width: 540px;
+        }
+    }
+}

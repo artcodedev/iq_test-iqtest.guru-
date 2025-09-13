@@ -1,0 +1,171 @@
+.Select_1 {
+    padding: 1.5rem;
+    border-radius: .5rem;
+    width: 100%;
+    background: #fff;
+    box-sizing: border-box;
+    height: 100%;
+    box-shadow: 0px 0px 15px 0px rgb(0 0 0/0.03),0px 2px 30px 0px rgb(0 0 0/0.08),0px 0px 1px 0px rgb(0 0 0/0.3);
+
+    &_wrap {
+        display: flex;
+        grid-gap: 1.5rem;
+        flex-direction: column;
+        height: 100%;
+
+        &_title {
+            display: none;
+        }
+
+        &_cont {
+
+            grid-template-columns: repeat(1, minmax(0, 1fr));
+            display: grid;
+            height: 100%;
+            grid-gap: 0.5rem;
+            box-sizing: border-box;
+            grid-gap: 2rem;
+            grid-template-rows: repeat(1, minmax(0, 1fr));
+            grid-template-columns: 1fr 2fr;
+            // height: 520px;
+            max-width: 1024px;
+
+            &_test {
+                border-radius: .5rem;
+                color: #006fee;
+                display: grid;
+                text-align: center;
+                justify-content: center;
+                align-items: center;
+                align-content: center;
+                grid-gap: .75rem;
+                height: 100%;
+                color: #fff;
+                line-height: 1;
+                background: #006fee;
+                font-size: 1.875rem;
+
+                &>span {
+                    font-size: 128px;
+                    font-weight: 700;
+                }
+            }
+
+            &_img {
+
+                display: none;
+
+            }
+
+            &_main {
+                padding-top: 2.25rem;
+                position: relative;
+
+                &_cont {
+                    &>h1 {
+                        font-size: 48px;
+                        margin: 0;
+                        color: #006fee;
+                        font-weight: 700;
+                    }
+
+                    &>p {
+                        font-size: 1.125rem;
+                        margin: 0;
+                        padding-top: 10px;
+                    }
+
+                    &_logo {
+                        display: flex;
+                        align-items: center;
+
+                        &>img {
+                            margin-right: 10px;
+                        }
+
+                        &>span {
+                            font-size: 24px;
+                            font-weight: 800;
+                            color: #151B28;
+                        }
+                    }
+
+                    &_ig {
+                        max-height: 300px;
+                        display: flex;
+                        justify-content: end;
+
+                        &>img {
+                            height: 520px;
+                            position: absolute;
+                            right: -70px;
+                            bottom: -150px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+@media screen and (max-width: 1024px) {
+    .Select_1 {
+        padding: 1rem;
+
+        &_wrap {
+
+            &_title {
+                display: block;
+                &>h1 {
+                    margin: 0;
+                    font-weight: 700;
+                    font-size: 1.125rem;
+                    text-align: center;
+                    width: 100%;
+                    color: #006fee;
+                }
+
+                &>p {
+                    width: 100%;
+                    text-align: center;
+                    margin: 0;
+                    font-size: .875rem;
+                }
+            }
+
+            &_cont {
+
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                display: grid;
+                height: 100%;
+                grid-gap: .5rem;
+                box-sizing: border-box;
+
+                &_test {
+
+                    font-size: 1rem;
+
+                    &>span {
+                        font-size: 60px;
+                    }
+                }
+
+                &_img {
+
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+
+                    &>img {
+                        max-height: 170px;
+                    }
+                }
+
+                &_main {
+                    display: none;
+                }
+            }
+        }
+    }
+}

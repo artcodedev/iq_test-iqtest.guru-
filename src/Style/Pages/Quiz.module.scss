@@ -1,0 +1,259 @@
+.Quiz {
+    z-index: 2;
+    position: relative;
+
+    &_line {
+        height: .25rem;
+        background: #e9e9ea;
+        position: sticky;
+        top: 65px;
+
+        &_active {
+            height: .25rem;
+            background: #0f766e;
+        }
+    }
+
+    &_wrap {
+        max-width: 980px;
+        margin: auto;
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+
+        &_but {
+            display: flex;
+            justify-items: center;
+            flex-direction: column;
+            align-items: center;
+
+
+            &>button {
+                margin-top: 2rem;
+                width: 100%;
+                max-width: 530px;
+                height: 60px;
+                background: #0d766e;
+                font-size: 1.125rem;
+                padding-left: 1.5rem;
+                padding-right: 1.5rem;
+                border-radius: 8px;
+                transition: all 200ms ease;
+                border: none;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            &>button:hover {
+                opacity: .8;
+                transition: all 200ms ease;
+            }
+
+            &>p {
+                color: rgba(64, 64, 64, 1);
+                font-size: .875rem;
+                text-align: center;
+                margin: 0;
+                padding-top: 9px;
+            }
+
+
+        }
+
+        &_pagination {
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+
+            &_cont {
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                max-width: 940px;
+                padding-left: 1.25rem;
+                padding-right: 1.25rem;
+                box-sizing: border-box;
+                border: 1px solid #e9eaee;
+                padding-top: .5rem;
+                padding-bottom: .5rem;
+                border-radius: .5rem;
+            }
+        }
+
+        &_questions {
+
+            padding-top: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            // max-width: 64rem;
+
+            &_txt {
+
+                width: 100%;
+
+                &_title {
+                    font-weight: 600;
+                    font-size: 24px;
+                    text-align: center;
+                    padding-bottom: 1.5rem;
+                    color: #2c3345;
+                }
+
+                &_quez {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    grid-gap: .75rem;
+
+                    &>button {
+                        width: 100%;
+                        max-width: 600px;
+                        padding: 1.5rem;
+                        font-size: 1rem;
+                        font-weight: 500;
+                        border-radius: .75rem;
+                        border: none;
+                        cursor: pointer;
+                        background: #d0e8d8;
+                        display: flex;
+                        color: #2C3345;
+                        justify-content: space-between;
+
+
+                        &>svg {
+                            width: 16px;
+                            padding-right: 1.5rem;
+                        }
+                    }
+
+                    &>button:hover {
+                        opacity: .85;
+                    }
+                }
+            }
+
+            &_img {
+                display: flex;
+                justify-content: space-between;
+                width: 100%;
+
+                &_main {
+                    border-radius: 14px;
+                    overflow: hidden;
+                    border: 1px solid #d8d8d8;
+                    box-shadow: 0px 0px 15px 0px rgb(0 0 0/0.03), 0px 2px 30px 0px rgb(0 0 0/0.08), 0px 0px 1px 0px rgb(0 0 0/0.3);
+                    width: 100%;
+                    max-width: 464px;
+
+                    &>img {
+                        min-width: 100%;
+                        height: 100%;
+                        max-height: 350px;
+                        max-width: 464px;
+                    }
+                }
+
+                &_quest {
+                    width: 50%;
+
+                    &_title {
+                        margin-bottom: 1rem;
+                        padding-left: 1.25rem;
+                        padding-right: 1.25rem;
+                        box-sizing: border-box;
+                        text-align: center;
+                    }
+
+                    &_qt {
+                        grid-auto-flow: column;
+                        grid-template-rows: repeat(3, minmax(0, 1fr));
+                        display: grid;
+                        grid-gap: .75rem;
+
+                        &>button {
+                            cursor: pointer;
+                            box-sizing: border-box;
+                            border: none;
+                            height: 100px;
+                            border-radius: 14px;
+
+                            background: #f9fafb;
+
+                            &>img {
+                                width: 56px;
+                                height: 40px;
+                            }
+                        }
+                    }
+                }
+            }
+
+        }
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .Quiz {
+        &_wrap {
+            padding-left: 1rem;
+            padding-right: 1rem;
+            padding-top: 0rem;
+
+            &_pagination {
+                margin-top: 65px;
+
+                &_cont {
+                    max-width: 540px;
+                }
+            }
+
+            &_questions {
+                padding-top: 1.125rem;
+
+                &_txt {
+                    &_title {
+                        padding-bottom: 3.2rem;
+                        padding-top: 10px;
+                    }
+
+                    &_quez {
+                        &>button {
+                            padding: 0;
+                            padding-left: 1.5rem;
+                            align-items: center;
+                            height: 58px;
+                            font-size: .97rem;
+                        }
+                    }
+                }
+
+                &_img {
+
+                    align-items: center;
+                    flex-direction: column;
+
+                    &_main {
+                        max-width: 340px;
+                    }
+
+                    &_quest {
+
+                        width: 100%;
+                        max-width: 540px;
+                        margin-top: 20px;
+
+                        &_qt {
+                            &>button {
+                                max-height: 64px;
+                            }
+                        }
+                    }
+                }
+
+            }
+        }
+    }
+}

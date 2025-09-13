@@ -1,0 +1,71 @@
+.Inroduction {
+    &_wrap {
+        max-width: 600px;
+        margin: auto;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        &>h1 {
+            margin: 0;
+            padding-top: 54px;
+            text-align: center;
+            font-size: 1.575rem;
+            font-weight: 600;
+
+            &>span {
+                color: #006fee;
+            }
+        }
+
+        &>p {
+            text-align: center;
+            font-size: 1.125rem;
+            padding-top: 2rem;
+            padding-bottom: 2rem;
+            color: hsl(240 5.26% 26.08%);
+            max-width: 400px;
+            margin: 0;
+        }
+
+
+        &_form {
+            max-width: 400px;
+            margin: auto;
+            width: 100%;
+
+            &_pole {
+                
+                &_wrap {
+                    width: 100%;
+                    padding: 7px;
+                    border: 2px solid #e2e2e3;
+                    border-radius: 14px;
+                    box-sizing: border-box;
+                }
+
+                
+            }
+
+            &_send {
+                margin-top: 1rem;
+                &>button {
+                    font-size: 1.125rem;
+                    box-sizing: border-box;
+                    width: 100%;
+                    height: 3rem;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    background: #0d766e;
+                    opacity: .7;
+                    border: none;
+                    color: #fff;
+                    border-radius: 8px;
+                    font-weight: 400;
+                }
+            }
+        }
+    }
+}

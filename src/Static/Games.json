@@ -1,0 +1,71 @@
+
+
+[
+    {
+        "title": "Memory match",
+        "stars": 3.7,
+        "dw": "8.234",
+        "u_title": "Visual-Spatial",
+        "description": "Improve your ability to remember things by training your brain to focus and recall information more effectively.",
+        "icon": "/public/games/memory_match_icon.svg",
+        "img": "/public/games/memory_match.svg",
+        "url": "https://doondook.studio/games/memory-match/v1.0.4/",
+        "alias": "memory_match",
+        "time": "10 min",
+        "type": "pattern_recognition"
+    },
+
+     {
+        "title": "DD Wording",
+        "stars": 3.7,
+        "dw": "9.764",
+        "u_title": "New",
+        "description": "The game requires to think critically and solve problems, which can help improve your problem-solving skills in real-life situations.",
+        "icon": "/public/games/dd_wording_icon.svg",
+        "img": "/public/games/dd_wording.svg",
+        "url": "https://doondook.studio/games/Wording/",
+        "alias": "dd_wording",
+        "time": "9 min",
+        "type": "new"
+    },
+    {
+        "title": "2048 Remastered",
+        "stars": 4.5,
+        "dw": "12.864",
+        "u_title": "Number Games",
+        "description": "Train your brain with this popular number puzzle! Combine matching tiles to reach the elusive 2048 block. This game enhances your strategic thinking and decision-making skills, helping you plan several moves ahead.",
+        "icon": "/public/games/2048_remastered_icon.svg",
+        "img": "/public/games/2048_remastered_cover.svg",
+        "url": "https://doondook.studio/games/2048-remastered/v1.0.2/",
+        "alias": "2048_remastered",
+        "time": "11 min",
+        "type": "number_games"
+    },
+    {
+        "title": "Mancala Classic",
+        "stars": 4.3,
+        "dw": "9.864",
+        "u_title": "Strategy",
+        "description": "This ancient board game develops counting skills, forward planning, and strategic thinking. Mancala encourages logical reasoning and helps improve your ability to anticipate your opponent’s moves.",
+        "icon": "/public/games/mancala_classic_icon.svg",
+        "img": "/public/games/mancala_classic.svg",
+        "url": "https://doondook.studio/games/mancala-classic/v1.0.2/",
+        "alias": "mancala_classic",
+        "time": "10 min",
+        "type": "number_games"
+    },
+
+     {
+        "title": "Sudoku",
+        "stars": 4.3,
+        "dw": "9.864",
+        "u_title": "Number Games",
+        "description": "Sharpen your concentration and logic with this timeless number puzzle. Sudoku helps improve pattern recognition, analytical thinking, and focus—skills that are useful both in learning and everyday problem-solving.",
+        "icon": "/public/games/sudoku_icon.svg",
+        "img": "/public/games/sudoku_cover.svg",
+        "url": "https://doondook.studio/games/sudoku/v1.0.3/",
+        "alias": "sudoku",
+        "time": "12 min",
+        "type": "number_games"
+    }
+]
